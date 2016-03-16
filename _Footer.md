@@ -1,1 +1,1 @@
-Plugin license info found at 
+Plugin license info found [here](https://github.com/JustBru00/EpicEnchants/wiki/Plugin-License)
