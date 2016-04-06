@@ -1,6 +1,6 @@
 #Current Enchantments
 
-###Sword/Axe
+###Sword
 Storm I: Has a 10% chance of spawning lightning. Lore is: &7Storm I   
 Toxic I: Has a 10% chance of giving other player nausea and poison.  
 Wither I: 10% chance on giving wither and slowness.  
